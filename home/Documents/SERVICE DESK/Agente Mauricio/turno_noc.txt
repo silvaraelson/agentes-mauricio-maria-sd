@@ -1,0 +1,8 @@
+# Atendentes do turno NOC, na ordem de tentativa da transferência (um por linha, nome igual ao do Chatmix).
+# O chatmix.py transferir tenta primeiro quem foi pedido; se estiver offline, o primeiro desta lista que estiver online.
+Gustavo Schimidt
+Lucas Geremias Geremias
+Yuri Silva
+Vinicius Barbosa
+Igor Diniz
+Aelson Rodrigues

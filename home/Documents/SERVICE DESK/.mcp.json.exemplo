@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "provisionamento": {
+      "command": "py",
+      "args": [
+        "C:/Users/SEU_USUARIO/Documents/SERVICE DESK/MCP Provisionamento/server.py"
+      ],
+      "cwd": "C:/Users/SEU_USUARIO/Documents/SERVICE DESK/MCP Provisionamento"
+    },
+    "OLT_Pro__Multiplic_": {
+      "command": "py",
+      "args": [
+        "-I",
+        "-X",
+        "utf8",
+        "C:/Users/SEU_USUARIO/Documents/SERVICE DESK/MCP OLT Pro/iniciar.py"
+      ],
+      "cwd": "C:/Users/SEU_USUARIO/Documents/SERVICE DESK/MCP OLT Pro"
+    }
+  }
+}

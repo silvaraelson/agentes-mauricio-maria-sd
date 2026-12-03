@@ -1,0 +1,9 @@
+{
+  "modo": "responder",
+  "cerebro": "chat",
+  "conversas_robo": [],
+  "destinos_envio": [],
+  "destinos_boletim": [],
+  "intervalo_seg": 2,
+  "max_respostas_por_minuto": 6
+}

@@ -1,0 +1,266 @@
+conhecimento/maria/agente-cadastro.md
+conhecimento/maria/feedback-apito-sonoro.md
+conhecimento/maria/feedback-enviar-casos-lucca.md
+conhecimento/maria/feedback-equipamento-so-confirmar-onu.md
+conhecimento/maria/feedback-interpretar-e-decidir.md
+conhecimento/maria/feedback-ler-tela-antes-de-perguntar.md
+conhecimento/maria/feedback-nao-excluir-onu.md
+conhecimento/maria/feedback-pon-primaria-secundaria.md
+conhecimento/maria/feedback-reaproveitar-login.md
+conhecimento/maria/project-vigia-agente-cadastro.md
+conhecimento/mauricio/feedback-formato-lista-campo.md
+conhecimento/mauricio/feedback-nao-trazer-senhas.md
+conhecimento/mauricio/feedback-tecnico-derruba-ativo-leonardo.md
+conhecimento/mauricio/feedback-teste-abaixo-2-minutos.md
+conhecimento/mauricio/feedback-troca-de-plano-transferir.md
+conhecimento/mauricio/feedback-troca-titularidade.md
+conhecimento/mauricio/obsidian-graphify-primeiro.md
+conhecimento/mauricio/setor-service-desk-noc.md
+home/.claude/skills/rebeca/SKILL.md
+home/.claude/skills/rebeca/pendencias.py
+home/.claude/skills/sempre-portugues/SKILL.md
+home/Documents/SERVICE DESK/.claude/agents/leitor-fotos-os.md
+home/Documents/SERVICE DESK/.claude/agents/mauricio-campo.md
+home/Documents/SERVICE DESK/.claude/agents/mauricio-limpeza.md
+home/Documents/SERVICE DESK/.claude/agents/mauricio-wifi.md
+home/Documents/SERVICE DESK/.claude/agents/mauricio.md
+home/Documents/SERVICE DESK/.claude/skills/atendimento-sd-provisionamento/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/coordenador-campo/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/coordenador-chats/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/indicadores-time-sd/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/indicadores-time-sd/scripts/atendimentos_por_operador.py
+home/Documents/SERVICE DESK/.claude/skills/indicadores-time-sd/scripts/graficos_aberturas.py
+home/Documents/SERVICE DESK/.claude/skills/indicadores-time-sd/scripts/indicadores_sd.py
+home/Documents/SERVICE DESK/.claude/skills/indicadores-time-sd/scripts/painel_artefato.py
+home/Documents/SERVICE DESK/.claude/skills/iniciar-turno/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/limpeza-cto-monitorada/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/limpeza-de-porta/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/lista-os-agendadas/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/avisos-e-whatsapp.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/equipes-e-turnos.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/erros-e-licoes.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/ferramentas-e-comandos.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/historico-de-ordens.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/limpeza-de-porta.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/provisionamento.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/sistemas-e-falhas.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-conhecimento/references/turno-e-automacoes.md
+home/Documents/SERVICE DESK/.claude/skills/mauricio-troca-de-titularidade/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/ont-outros-fabricantes/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/ont-outros-fabricantes/references/modelos-detalhe.md
+home/Documents/SERVICE DESK/.claude/skills/painel-atendimentos/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/scripts/acompanhar.py
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/scripts/dividir_fila.py
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/scripts/mensagem_lucca.py
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/scripts/olt_helper.py
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/scripts/olt_snap.py
+home/Documents/SERVICE DESK/.claude/skills/sd-equipamento-mudanca/scripts/painel_para_fila.py
+home/Documents/SERVICE DESK/.claude/skills/whatsapp-automacao/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-diagnostico/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-diagnostico/references/casos-reais.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-diagnostico/references/licoes.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/references/canais-brasil.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/references/metodo-diagnostico.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/references/padroes.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/references/projeto-capacidade.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/references/rf-e-metricas.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-fundamentos/references/seguranca-e-rede.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-huawei-ont/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-huawei-ont/references/diagnostico.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-huawei-ont/references/leds-e-sinal.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-huawei-ont/references/modelos.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-huawei-ont/references/ont-com-unifi.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-huawei-ont/references/wifi-config.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-melhoria-continua/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-portal-wifeed/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-portal-wifeed/references/lgpd-marco-civil.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-portal-wifeed/references/plataforma.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-portal-wifeed/references/portal-cativo-unifi.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-portal-wifeed/references/problemas-portal.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-ap/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-ap/references/caso-fio-8-rj45.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-ap/references/diagnostico-campo.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-ap/references/modelos-e-leds.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-ap/references/poe-e-cabeamento.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-controladora/SKILL.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-controladora/references/adocao-e-inform.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-controladora/references/api-monitoramento.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-controladora/references/config-boas-praticas.md
+home/Documents/SERVICE DESK/.claude/skills/wifi-unifi-controladora/references/metricas-e-alertas.md
+home/Documents/SERVICE DESK/Agente Mauricio/atualiza_grafo.py
+home/Documents/SERVICE DESK/Agente Mauricio/base_guarda.py
+home/Documents/SERVICE DESK/Agente Mauricio/boletim.py
+home/Documents/SERVICE DESK/Agente Mauricio/confere_serial.py
+home/Documents/SERVICE DESK/Agente Mauricio/coord_historico.csv
+home/Documents/SERVICE DESK/Agente Mauricio/corte_limite.py
+home/Documents/SERVICE DESK/Agente Mauricio/estudo_paralelismo.md
+home/Documents/SERVICE DESK/Agente Mauricio/fila_cadastro.csv
+home/Documents/SERVICE DESK/Agente Mauricio/fila_cadastro_limpeza.csv
+home/Documents/SERVICE DESK/Agente Mauricio/foto_pon.py
+home/Documents/SERVICE DESK/Agente Mauricio/iniciar_mauricio.ps1
+home/Documents/SERVICE DESK/Agente Mauricio/iniciar_rebeca_turno.ps1
+home/Documents/SERVICE DESK/Agente Mauricio/limpeza.py
+home/Documents/SERVICE DESK/Agente Mauricio/limpeza_cto.py
+home/Documents/SERVICE DESK/Agente Mauricio/limpeza_porta_para_maria.csv
+home/Documents/SERVICE DESK/Agente Mauricio/lista_os.py
+home/Documents/SERVICE DESK/Agente Mauricio/monitor_pon.py
+home/Documents/SERVICE DESK/Agente Mauricio/oculto.vbs
+home/Documents/SERVICE DESK/Agente Mauricio/plano_dia.py
+home/Documents/SERVICE DESK/Agente Mauricio/pon_teste_baixo.csv
+home/Documents/SERVICE DESK/Agente Mauricio/preparar_abas.py
+home/Documents/SERVICE DESK/Agente Mauricio/puxar_lista_dia.py
+home/Documents/SERVICE DESK/Agente Mauricio/ram_guarda.csv
+home/Documents/SERVICE DESK/Agente Mauricio/rede_neutra.py
+home/Documents/SERVICE DESK/Agente Mauricio/saudacao.txt
+home/Documents/SERVICE DESK/Agente Mauricio/sinal_vizinhos.py
+home/Documents/SERVICE DESK/Agente Mauricio/sugestoes_aprendizado.md
+home/Documents/SERVICE DESK/Agente Mauricio/tecnicos.txt
+home/Documents/SERVICE DESK/Agente Mauricio/tempo_atendimento.csv
+home/Documents/SERVICE DESK/Agente Mauricio/teto.txt
+home/Documents/SERVICE DESK/Agente Mauricio/transcrever_audio.py
+home/Documents/SERVICE DESK/Agente Mauricio/turno_noc.txt
+home/Documents/SERVICE DESK/Agente Mauricio/turno_rebeca.ps1
+home/Documents/SERVICE DESK/MCP OLT Pro/iniciar.py
+home/Documents/SERVICE DESK/MCP OLT Pro/package.json
+home/Documents/SERVICE DESK/MCP OLT Pro/server/index.js
+home/Documents/SERVICE DESK/MCP Provisionamento/0_instalar.bat
+home/Documents/SERVICE DESK/MCP Provisionamento/1_login.bat
+home/Documents/SERVICE DESK/MCP Provisionamento/README.md
+home/Documents/SERVICE DESK/MCP Provisionamento/consulta_onts.py
+home/Documents/SERVICE DESK/MCP Provisionamento/fluxos.json
+home/Documents/SERVICE DESK/MCP Provisionamento/login.py
+home/Documents/SERVICE DESK/MCP Provisionamento/mk_cli.py
+home/Documents/SERVICE DESK/MCP Provisionamento/mk_limpeza.py
+home/Documents/SERVICE DESK/MCP Provisionamento/mk_web.py
+home/Documents/SERVICE DESK/MCP Provisionamento/olt_web.py
+home/Documents/SERVICE DESK/MCP Provisionamento/onts_olt_pro_2026-11-16.csv
+home/Documents/SERVICE DESK/MCP Provisionamento/onts_olt_pro_2026-11-19.csv
+home/Documents/SERVICE DESK/MCP Provisionamento/onts_olt_pro_2026-11-20.csv
+home/Documents/SERVICE DESK/MCP Provisionamento/onts_olt_pro_2026-11-21.csv
+home/Documents/SERVICE DESK/MCP Provisionamento/onts_olt_pro_2026-11-22.csv
+home/Documents/SERVICE DESK/MCP Provisionamento/onts_olt_pro_2026-11-23.csv
+home/Documents/SERVICE DESK/MCP Provisionamento/requirements.txt
+home/Documents/SERVICE DESK/MCP Provisionamento/server.py
+home/Documents/SERVICE DESK/Mauricio Campo/Bot Telegram Campo/SALVAR_WIFI.bat
+home/Documents/SERVICE DESK/Mauricio Campo/Bot Telegram Campo/audio_telegram.py
+home/Documents/SERVICE DESK/Mauricio Campo/Bot Telegram Campo/bot.py
+home/Documents/SERVICE DESK/Mauricio Campo/Bot Telegram Campo/mauricio_wifi.py
+home/Documents/SERVICE DESK/Mauricio Campo/Bot Telegram Campo/salvar_wifi.py
+home/Documents/SERVICE DESK/Mauricio Campo/Bot Telegram Campo/wifi_chat.py
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/LIGAR_ROBO.bat
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/PARAR_ROBO.bat
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/boletim/RODAR_BOLETIM.bat
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/boletim/boletim_diario.py
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/boletim/gerar_2026-11-22.py
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/responder_chat.py
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/robo.py
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/transcrever.py
+home/Documents/SERVICE DESK/Mauricio Campo/WhatsApp Automacao/wa.py
+home/Documents/SERVICE DESK/Mauricio Campo/canal.py
+home/Documents/SERVICE DESK/Mauricio Campo/candidatos_script.csv
+home/Documents/SERVICE DESK/Mauricio Campo/coord.py
+home/Documents/SERVICE DESK/Mauricio Campo/coord_historico.csv
+home/Documents/SERVICE DESK/Mauricio Campo/iniciar_campo.ps1
+home/Documents/SERVICE DESK/Mauricio Campo/mcp_campo.json
+home/Documents/SERVICE DESK/Mauricio Campo/modelos_ont.csv
+home/Documents/SERVICE DESK/Mauricio Campo/modelos_ont.py
+home/Documents/SERVICE DESK/Mauricio Campo/monitoramento.py
+home/Documents/SERVICE DESK/Mauricio Campo/os_provedor.py
+home/Documents/SERVICE DESK/Mauricio Campo/pedido_aelson.md
+home/Documents/SERVICE DESK/Mauricio Campo/plano_conectores.py
+home/Documents/SERVICE DESK/Mauricio Campo/pontos_nomeados.csv
+home/Documents/SERVICE DESK/Mauricio Campo/pontos_nomeados.py
+home/Documents/SERVICE DESK/Mauricio Campo/sinal_abaixo_grupos.py
+home/Documents/SERVICE DESK/Mauricio Campo/sinal_divergente_cto.py
+home/Documents/SERVICE DESK/Mauricio Campo/unifi_inventario.csv
+home/Documents/SERVICE DESK/Mauricio Campo/unifi_leitura.py
+home/Documents/SERVICE DESK/Mauricio Campo/unifi_tela.py
+home/Documents/SERVICE DESK/Mauricio Campo/vigia_canal.py
+home/Documents/SERVICE DESK/Mauricio Titularidade/INICIAR_VIGIA_TITULARIDADE.vbs
+home/Documents/SERVICE DESK/Mauricio Titularidade/vigia_titularidade.py
+home/Documents/SERVICE DESK/Painel Atendimentos/coletar.py
+home/Documents/SERVICE DESK/Painel Atendimentos/explora.py
+home/Documents/SERVICE DESK/Painel Atendimentos/explora_hist.py
+home/Documents/SERVICE DESK/Painel Atendimentos/render_app/app.py
+home/Documents/SERVICE DESK/Painel Atendimentos/render_app/index.html
+home/Documents/SERVICE DESK/Painel Atendimentos/render_app/render.yaml
+home/Documents/SERVICE DESK/Painel Atendimentos/render_app/requirements.txt
+home/Documents/SERVICE DESK/Painel Atendimentos/rodar_coleta.ps1
+home/Downloads/AREA PROJETOS/Agente cadastro/0_RODAR_TUDO.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/0_VIGIA_CLAUDE.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/0_instalar.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/1_coletar.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/1b_ler_fotos.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/2_decidir.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/3_simular.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/4_aplicar.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/4b_aplicar_aprovados.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/6_acompanhamento.bat
+home/Downloads/AREA PROJETOS/Agente cadastro/README.md
+home/Downloads/AREA PROJETOS/Agente cadastro/acompanhamento.py
+home/Downloads/AREA PROJETOS/Agente cadastro/acompanhamento_fotos.csv
+home/Downloads/AREA PROJETOS/Agente cadastro/agendamentos/documentar-provisionados-mauricio/SKILL.md
+home/Downloads/AREA PROJETOS/Agente cadastro/agendamentos/enviar-casos-lucca/SKILL.md
+home/Downloads/AREA PROJETOS/Agente cadastro/agendamentos/retomada_maria_modelo.md
+home/Downloads/AREA PROJETOS/Agente cadastro/agendamentos/retomar-agora-maria/SKILL.md
+home/Downloads/AREA PROJETOS/Agente cadastro/agendamentos/vigia-fim-de-semana/SKILL.md
+home/Downloads/AREA PROJETOS/Agente cadastro/agendamentos/vigia-gravacoes-9h/SKILL.md
+home/Downloads/AREA PROJETOS/Agente cadastro/aplicar.py
+home/Downloads/AREA PROJETOS/Agente cadastro/casos.csv
+home/Downloads/AREA PROJETOS/Agente cadastro/coletar.py
+home/Downloads/AREA PROJETOS/Agente cadastro/coletor_navegador.js
+home/Downloads/AREA PROJETOS/Agente cadastro/completar_falta.py
+home/Downloads/AREA PROJETOS/Agente cadastro/config.py
+home/Downloads/AREA PROJETOS/Agente cadastro/controle.py
+home/Downloads/AREA PROJETOS/Agente cadastro/decidir.py
+home/Downloads/AREA PROJETOS/Agente cadastro/espera_mauricio.py
+home/Downloads/AREA PROJETOS/Agente cadastro/fotos_mauricio.py
+home/Downloads/AREA PROJETOS/Agente cadastro/fotos_painel.py
+home/Downloads/AREA PROJETOS/Agente cadastro/guarda_vigia.py
+home/Downloads/AREA PROJETOS/Agente cadastro/importar_mauricio.py
+home/Downloads/AREA PROJETOS/Agente cadastro/ler_fotos.py
+home/Downloads/AREA PROJETOS/Agente cadastro/mk.py
+home/Downloads/AREA PROJETOS/Agente cadastro/painel_status.py
+home/Downloads/AREA PROJETOS/Agente cadastro/piloto_2026-11-09/proposta.csv
+home/Downloads/AREA PROJETOS/Agente cadastro/proposta.csv
+home/Downloads/AREA PROJETOS/Agente cadastro/regras.py
+home/Downloads/AREA PROJETOS/Agente cadastro/requirements.txt
+home/Downloads/AREA PROJETOS/Agente cadastro/rodar_tudo.py
+home/Downloads/AREA PROJETOS/Agente cadastro/vigia.py
+home/Downloads/AREA PROJETOS/Bot Telegram Campo/SALVAR_WIFI.bat
+home/Downloads/AREA PROJETOS/Bot Telegram Campo/audio_telegram.py
+home/Downloads/AREA PROJETOS/Bot Telegram Campo/bot.py
+home/Downloads/AREA PROJETOS/Bot Telegram Campo/mauricio_wifi.py
+home/Downloads/AREA PROJETOS/Bot Telegram Campo/salvar_wifi.py
+home/Downloads/AREA PROJETOS/Bot Telegram Campo/wifi_chat.py
+home/Downloads/AREA PROJETOS/OLT Pro Gravacao MCP/README.md
+home/Downloads/AREA PROJETOS/OLT Pro Gravacao MCP/manifest.json
+home/Downloads/AREA PROJETOS/OLT Pro Gravacao MCP/package.json
+home/Downloads/AREA PROJETOS/OLT Pro Gravacao MCP/server/index.js
+home/Downloads/AREA PROJETOS/OLT Pro Gravacao MCP/server/provisionamento.js
+home/Downloads/AREA PROJETOS/Painel Automacoes/ABRIR_PAINEL.vbs
+home/Downloads/AREA PROJETOS/Painel Automacoes/INICIAR_PAINEL.vbs
+home/Downloads/AREA PROJETOS/Painel Automacoes/LIGAR_CANAIS_MAURICIO.bat
+home/Downloads/AREA PROJETOS/Painel Automacoes/MOSTRAR_TUDO.vbs
+home/Downloads/AREA PROJETOS/Painel Automacoes/RELIGAR_TUDO.vbs
+home/Downloads/AREA PROJETOS/Painel Automacoes/acordar_agente.py
+home/Downloads/AREA PROJETOS/Painel Automacoes/medir_ram.py
+home/Downloads/AREA PROJETOS/Painel Automacoes/ocultas.json
+home/Downloads/AREA PROJETOS/Painel Automacoes/organograma_automacoes.html
+home/Downloads/AREA PROJETOS/Painel Automacoes/painel.ps1
+home/Downloads/AREA PROJETOS/Painel Automacoes/ram_historico.csv
+home/Downloads/AREA PROJETOS/Painel Automacoes/religar_tudo.ps1
+home/Downloads/AREA PROJETOS/Painel Automacoes/retomar_guarda.py
+home/Downloads/AREA PROJETOS/Painel Automacoes/sala.py
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/LIGAR_ROBO.bat
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/PARAR_ROBO.bat
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/boletim/RODAR_BOLETIM.bat
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/boletim/boletim_diario.py
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/boletim/gerar_2026-11-22.py
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/responder_chat.py
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/robo.py
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/transcrever.py
+home/Downloads/AREA PROJETOS/WhatsApp Automacao/wa.py

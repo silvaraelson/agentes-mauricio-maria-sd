@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: painel-atendimentos-sd
+    runtime: python
+    plan: free
+    buildCommand: "echo sem dependencias"
+    startCommand: "python app.py"
+    healthCheckPath: /saude
+    envVars:
+      - key: PAINEL_USUARIO
+        sync: false
+      - key: PAINEL_SENHA
+        sync: false
+      - key: PAINEL_CHAVE
+        sync: false

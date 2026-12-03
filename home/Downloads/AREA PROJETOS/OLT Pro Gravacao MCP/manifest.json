@@ -1,0 +1,81 @@
+{
+  "manifest_version": "0.2",
+  "name": "oltpro-gravacao-multiplic",
+  "display_name": "OLT Pro · gravação (Multiplic)",
+  "version": "1.2.0",
+  "description": "GRAVA no OLTPRO da Multiplic: quarentena de ONU (simular, criar, cancelar) e, desde a 1.1.0, provisionar e desprovisionar ONT (instalação, mudança, troca; ONU em bridge ou ONT com PPPoE lido do ERP). Sempre em 2 passos (simular → gravar), cada gravação com motivo e quem pediu. Nada de reiniciar, trocar PPPoE de ONT já provisionada ou mexer em porta de outra forma.",
+  "author": {
+    "name": "Kathelyn - Multiplicnet (1.1.0/1.2.0: provisionamento acrescentado a pedido do Aelson)"
+  },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ],
+      "env": {
+        "OLTPRO_URL": "${user_config.url}",
+        "OLTPRO_USER": "${user_config.usuario}",
+        "OLTPRO_PASS": "${user_config.senha}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "quarentena_simular",
+      "description": "Passo 1, não grava: confere a lista e devolve o plano e um código."
+    },
+    {
+      "name": "quarentena_gravar",
+      "description": "Passo 2, grava: cria as quarentenas do plano, com motivo e quem pediu."
+    },
+    {
+      "name": "quarentena_cancelar",
+      "description": "Grava: cancela uma quarentena pelo ID, com motivo, quem pediu e confirmação."
+    },
+    {
+      "name": "ont_aguardando",
+      "description": "Só leitura: ONTs aguardando provisionamento e a OLT/slot/PON onde foram detectadas."
+    },
+    {
+      "name": "provisionar_simular",
+      "description": "Passo 1, não grava: confere OLT, template, PON detectada, CTO, porta e PPPoE do ERP e devolve plano e código (instalação, mudança ou troca; ont_router ou onu_bridge)."
+    },
+    {
+      "name": "desprovisionar_simular",
+      "description": "Passo 1, não grava: monta o plano de remover o provisionamento de uma ONT."
+    },
+    {
+      "name": "provisionar_gravar",
+      "description": "Passo 2, grava: executa o plano (remover → provisionar → vincular CTO), com motivo e quem pediu."
+    },
+    {
+      "name": "provisionar_status",
+      "description": "Só leitura: andamento de um job de provisionar ou remover."
+    }
+  ],
+  "user_config": {
+    "url": {
+      "type": "string",
+      "title": "Endereço do OLTPRO",
+      "default": "https://oltpro.SEU-PROVEDOR.com.br",
+      "required": true,
+      "description": "Endereço base do sistema"
+    },
+    "usuario": {
+      "type": "string",
+      "title": "E-mail de acesso ao OLTPRO",
+      "required": true,
+      "description": "O e-mail do usuário que pode criar quarentena e provisionar no OLTPRO"
+    },
+    "senha": {
+      "type": "string",
+      "title": "Senha do OLTPRO",
+      "sensitive": true,
+      "required": true,
+      "description": "Fica guardada no cofre do sistema; o Claude não vê"
+    }
+  }
+}

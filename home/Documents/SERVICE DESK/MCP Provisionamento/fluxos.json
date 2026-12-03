@@ -1,0 +1,483 @@
+{
+  "_leia": "Preencha com o manual do painel do OLT Pro. 'passos' vazio = fluxo ainda não mapeado (o MCP responde NAO_MAPEADO e não toca no painel). Ações: goto(url) | clicar(alvo) | preencher(alvo,valor) | selecionar(alvo,valor) | esperar_texto(texto) | conferir_texto(texto) | pausa(segundos). 'alvo' = 'texto=Provisionar' | 'css=#id' | 'label=Serial'. 'valor' aceita {campos} do fluxo, ex.: {serial}. Passo com \"grava\": true é o que altera o painel: na simulação o MCP para ANTES dele.",
+  "painel_url": "https://oltpro.SEU-PROVEDOR.com.br/",
+  "login_marcador": "",
+  "erros_conhecidos": [],
+  "fluxos": {
+    "provisionar_ont": {
+      "descricao": "Instalação: provisionar a ONT na tela 'Provisionar ONT' do OLT Pro (OLT, template, serial, modelo, descrição = código do cliente no ERP, slot, PON, PPPoE e, opcional, CTO/porta).",
+      "campos": [
+        "serial",
+        "codigo_cliente",
+        "pppoe",
+        "olt",
+        "slot",
+        "pon",
+        "modelo",
+        "template",
+        "vlan",
+        "cto",
+        "porta"
+      ],
+      "obrigatorios": [
+        "serial",
+        "codigo_cliente",
+        "olt",
+        "slot",
+        "pon"
+      ],
+      "passos": [
+        {
+          "acao": "goto",
+          "url": "https://oltpro.SEU-PROVEDOR.com.br/?r=1#dashboard"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 2
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=a[href=\"#provision\"]"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#polt",
+          "valor": "{olt}"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#ptmpl",
+          "valor": "{template}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#ps",
+          "valor": "{serial}"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pmodelo",
+          "valor": "{modelo} —",
+          "se": "modelo"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pdesc",
+          "valor": "{codigo_cliente}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pslot",
+          "valor": "{slot}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#ppon",
+          "valor": "{pon}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pvlan",
+          "valor": "{vlan}",
+          "se": "vlan"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#plogin",
+          "valor": "{pppoe}",
+          "se": "pppoe"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 2,
+          "se": "pppoe"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#plogin-ac > div",
+          "se": "pppoe"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1,
+          "se": "pppoe"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pcto",
+          "valor": "{cto} (",
+          "se": "cto"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1.5,
+          "se": "cto"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pctoport",
+          "valor": "Porta {porta}",
+          "se": "porta"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#pbtn",
+          "grava": true
+        },
+        {
+          "acao": "pausa",
+          "segundos": 15
+        },
+        {
+          "acao": "capturar",
+          "alvo": "css=#pterm"
+        }
+      ],
+      "padroes": {
+        "template": "Router PPPoE — MA5800"
+      },
+      "aviso": "A senha do PPPoE NÃO é preenchida pelo MCP (não digito senhas): o campo #ppass fica em branco. Se o painel exigir a senha, o terminal mostrará o erro; definir com o Aelson como ela entra."
+    },
+    "provisionar_ont_mudanca": {
+      "descricao": "Mudança de endereço: provisiona na PON nova pelo mesmo formulário.",
+      "campos": [
+        "serial",
+        "codigo_cliente",
+        "pppoe",
+        "olt",
+        "slot",
+        "pon",
+        "modelo",
+        "template",
+        "vlan",
+        "cto",
+        "porta",
+        "olt_antiga",
+        "pon_antiga"
+      ],
+      "obrigatorios": [
+        "serial",
+        "codigo_cliente",
+        "olt",
+        "slot",
+        "pon"
+      ],
+      "passos": [
+        {
+          "acao": "goto",
+          "url": "https://oltpro.SEU-PROVEDOR.com.br/?r=1#dashboard"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 2
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=a[href=\"#provision\"]"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#polt",
+          "valor": "{olt}"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#ptmpl",
+          "valor": "{template}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#ps",
+          "valor": "{serial}"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pmodelo",
+          "valor": "{modelo} —",
+          "se": "modelo"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pdesc",
+          "valor": "{codigo_cliente}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pslot",
+          "valor": "{slot}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#ppon",
+          "valor": "{pon}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pvlan",
+          "valor": "{vlan}",
+          "se": "vlan"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#plogin",
+          "valor": "{pppoe}",
+          "se": "pppoe"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 2,
+          "se": "pppoe"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#plogin-ac > div",
+          "se": "pppoe"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1,
+          "se": "pppoe"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pcto",
+          "valor": "{cto} (",
+          "se": "cto"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1.5,
+          "se": "cto"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pctoport",
+          "valor": "Porta {porta}",
+          "se": "porta"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#pbtn",
+          "grava": true
+        },
+        {
+          "acao": "pausa",
+          "segundos": 15
+        },
+        {
+          "acao": "capturar",
+          "alvo": "css=#pterm"
+        }
+      ],
+      "padroes": {
+        "template": "Router PPPoE — MA5800"
+      },
+      "aviso": "A senha do PPPoE NÃO é preenchida pelo MCP (não digito senhas): o campo #ppass fica em branco. Se o painel exigir a senha, o terminal mostrará o erro; definir com o Aelson como ela entra. A remoção da ONT/porta antiga NÃO está mapeada: conferir no OLT Pro se a PON antiga ficou com a ONT e avisar o Aelson."
+    },
+    "trocar_ont": {
+      "descricao": "Manutenção: provisiona o serial novo no mesmo login pelo mesmo formulário.",
+      "campos": [
+        "serial_antigo",
+        "serial",
+        "codigo_cliente",
+        "pppoe",
+        "olt",
+        "slot",
+        "pon",
+        "modelo",
+        "template",
+        "vlan",
+        "cto",
+        "porta"
+      ],
+      "obrigatorios": [
+        "serial_antigo",
+        "serial",
+        "codigo_cliente",
+        "olt",
+        "slot",
+        "pon"
+      ],
+      "passos": [
+        {
+          "acao": "clicar",
+          "alvo": "css=a[href=\"#provision\"]"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#polt",
+          "valor": "{olt}"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#ptmpl",
+          "valor": "{template}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#ps",
+          "valor": "{serial}"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pmodelo",
+          "valor": "{modelo} —",
+          "se": "modelo"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pdesc",
+          "valor": "{codigo_cliente}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pslot",
+          "valor": "{slot}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#ppon",
+          "valor": "{pon}"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#pvlan",
+          "valor": "{vlan}",
+          "se": "vlan"
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#plogin",
+          "valor": "{pppoe}",
+          "se": "pppoe"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 2,
+          "se": "pppoe"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#plogin-ac > div",
+          "se": "pppoe"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1,
+          "se": "pppoe"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pcto",
+          "valor": "{cto} (",
+          "se": "cto"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1.5,
+          "se": "cto"
+        },
+        {
+          "acao": "selecionar",
+          "alvo": "css=#pctoport",
+          "valor": "Porta {porta}",
+          "se": "porta"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#pbtn",
+          "grava": true
+        },
+        {
+          "acao": "pausa",
+          "segundos": 15
+        },
+        {
+          "acao": "capturar",
+          "alvo": "css=#pterm"
+        }
+      ],
+      "padroes": {
+        "template": "Router PPPoE — MA5800"
+      },
+      "aviso": "A senha do PPPoE NÃO é preenchida pelo MCP (não digito senhas): o campo #ppass fica em branco. Se o painel exigir a senha, o terminal mostrará o erro; definir com o Aelson como ela entra. A remoção do serial antigo NÃO está mapeada: conferir no OLT Pro e avisar o Aelson."
+    },
+    "remover_provisionamento": {
+      "descricao": "Remover a ONT da OLT (OLT Pro > Equipamentos > serial > Zona de risco > Remover ONT > Confirmar Remoção). Autorizado pelo Aelson (16/11/2026) só para ONT OFFLINE (do cliente da O.S. ou de outro cliente); nunca ONT online/de cliente ativo. Use antes de re-provisionar uma ONT registrada em PON antiga ('SN already exists').",
+      "campos": [
+        "serial",
+        "olt"
+      ],
+      "obrigatorios": [
+        "serial"
+      ],
+      "passos": [
+        {
+          "acao": "goto",
+          "url": "https://oltpro.SEU-PROVEDOR.com.br/#ontsdb"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 2
+        },
+        {
+          "acao": "preencher",
+          "alvo": "css=#db-s",
+          "valor": "{serial}"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 3
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=tr:has-text(\"{olt}\") a:has-text(\"{serial}\")"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 3
+        },
+        {
+          "acao": "conferir_texto",
+          "texto": "Zona de risco"
+        },
+        {
+          "acao": "clicar",
+          "alvo": "texto=Remover ONT"
+        },
+        {
+          "acao": "pausa",
+          "segundos": 1
+        },
+        {
+          "acao": "clicar",
+          "alvo": "css=#deprov-btns button",
+          "grava": true
+        },
+        {
+          "acao": "pausa",
+          "segundos": 18
+        },
+        {
+          "acao": "capturar",
+          "alvo": "css=#deprov-term"
+        }
+      ],
+      "aviso": "Confira antes: ONT OFFLINE e sem cliente ativo ligado (detalhe_ont). Se houver duas linhas com o mesmo serial (OLTs diferentes), informe 'olt'. Depois da remoção, ajuste registro_provisionamento.csv (GRAVADO -> GRAVADO_NAO_CONFIRMADO) e re-provisione."
+    }
+  },
+  "logado_marcador": "css=#global-search",
+  "_mapeado_em": "12/11/2026, tela 'Provisionar ONT' (#provision) do OLTPRO v3.0; ids dos campos: polt, ptmpl, ps, pmodelo, pdesc, pslot, ppon, pvlan, plogin, ppass, pcto, pctoport, pbtn; resultado em #pterm"
+}

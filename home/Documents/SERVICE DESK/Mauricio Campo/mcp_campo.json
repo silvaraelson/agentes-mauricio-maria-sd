@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "OLT_Pro__Multiplic_": {
+      "command": "py",
+      "args": [
+        "-I",
+        "-X",
+        "utf8",
+        "C:/Users/SEU_USUARIO/Documents/SERVICE DESK/MCP OLT Pro/iniciar.py"
+      ],
+      "cwd": "C:/Users/SEU_USUARIO/Documents/SERVICE DESK/MCP OLT Pro"
+    }
+  }
+}

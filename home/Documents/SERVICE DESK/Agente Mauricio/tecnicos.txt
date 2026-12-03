@@ -1,0 +1,5 @@
+# Contatos de TÉCNICO que o vigia pode pegar no Chatmix (Aelson, 24/11/2026).
+# Um nome (ou começo de nome) por linha; maiúsculas e minúsculas tanto faz. Vale na hora, sem reiniciar o vigia.
+# "equipe " pega todas as "Equipe ..." (Equipe Kelvin, Equipe Hariel...). Infra e "Engenharia 02" ficam de fora sempre.
+# Contato que não estiver aqui (ex.: "Dia Telecom") NÃO é pego: fica para os humanos do NOC.
+# Equipe Exemplo
