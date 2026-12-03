@@ -106,6 +106,7 @@ home/Documents/SERVICE DESK/Agente Mauricio/limpeza.py
 home/Documents/SERVICE DESK/Agente Mauricio/limpeza_cto.py
 home/Documents/SERVICE DESK/Agente Mauricio/limpeza_porta_para_maria.csv
 home/Documents/SERVICE DESK/Agente Mauricio/lista_os.py
+home/Documents/SERVICE DESK/Agente Mauricio/mk_hook.js
 home/Documents/SERVICE DESK/Agente Mauricio/monitor_pon.py
 home/Documents/SERVICE DESK/Agente Mauricio/oculto.vbs
 home/Documents/SERVICE DESK/Agente Mauricio/plano_dia.py

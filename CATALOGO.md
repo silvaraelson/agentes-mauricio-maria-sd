@@ -59,6 +59,7 @@ Scripts do dia a dia: lista de O.S., plano do dia, limpeza de porta/CTO, foto e 
 | `limpeza.py` | Limpeza de Porta — comando único do subagente (Maurício Limpeza). |
 | `limpeza_cto.py` | Limpeza de Porta — classifica as conexões de uma CTO a partir da planilha do MK. |
 | `lista_os.py` | Lista das O.S. agendadas para o dia (Maurício, ensinado pelo Aelson em 22/11/2026). Só LÊ o MK; nunca grava. |
+| `mk_hook.js` | Amortecedor de popups do MK (16/11/2026): cole no javascript_tool da aba do MK ANTES de clicar no ✓ do assistente |
 | `monitor_pon.py` | Limpeza de CTO monitorada — acompanha AO VIVO as PONs que atendem o grupo da CTO enquanto o técnico |
 | `oculto.vbs` | Roda um script PowerShell SEM abrir janela (as tarefas agendadas piscavam o console). Rebeca, 26/11/2026. |
 | `plano_dia.py` | Plano do dia: diz, para cada O.S. da lista do dia, qual fluxo o Maurício deve seguir (sem gastar IA). |

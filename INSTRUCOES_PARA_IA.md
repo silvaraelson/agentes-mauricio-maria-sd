@@ -2,6 +2,8 @@
 
 Leia este arquivo **inteiro** antes de executar qualquer coisa. Fale sempre em **português do Brasil** com o usuário, inclusive nas perguntas, nos avisos e na descrição dos comandos (skill `sempre-portugues`).
 
+> Se a máquina só vai **provisionar e acessar o MK**, siga o [`GUIA_PROVISIONAR_E_MK.md`](GUIA_PROVISIONAR_E_MK.md) e ignore o resto.
+
 ## 1. Entenda antes de instalar
 
 1. Leia o `README.md` (quem é cada agente) e o `CATALOGO.md` (o que faz cada skill e cada script).

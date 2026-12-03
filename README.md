@@ -2,7 +2,9 @@
 
 Este repositório reúne as **skills, os agentes e as automações** que dois agentes de IA (Claude Code) usam no Service Desk / NOC de um provedor de internet por fibra (FTTH). Ele existe para que **outros agentes de IA** possam estudar, reaproveitar e instalar o que já foi construído.
 
-> **Para a IA que vai instalar:** comece por [`INSTRUCOES_PARA_IA.md`](INSTRUCOES_PARA_IA.md). O mapa completo de cada skill e de cada script está no [`CATALOGO.md`](CATALOGO.md).
+> **Só vai provisionar e acessar o MK?** Use o guia curto [`GUIA_PROVISIONAR_E_MK.md`](GUIA_PROVISIONAR_E_MK.md).
+>
+> **Para a IA que vai instalar tudo:** comece por [`INSTRUCOES_PARA_IA.md`](INSTRUCOES_PARA_IA.md). O mapa completo de cada skill e de cada script está no [`CATALOGO.md`](CATALOGO.md).
 
 ## Quem são os agentes
 
@@ -17,6 +19,7 @@ Este repositório reúne as **skills, os agentes e as automações** que dois ag
 ## O que tem aqui
 
 ```
+GUIA_PROVISIONAR_E_MK.md  guia curto: só provisionar no OLT Pro e acessar o MK
 INSTRUCOES_PARA_IA.md   passo a passo da instalação (para a IA ler primeiro)
 CATALOGO.md             todas as skills, agentes e scripts, com o que cada um faz
 SEGURANCA.md            o que foi retirado, onde pôr as credenciais e as travas que não mudam
